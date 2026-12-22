@@ -1,0 +1,3 @@
+# Política de privacidad de Lector PDF
+
+Publicada en GitHub Pages: https://stbn3.github.io/lector-pdf-privacidad/
